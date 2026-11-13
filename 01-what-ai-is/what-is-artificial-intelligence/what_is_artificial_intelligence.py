@@ -1,6 +1,6 @@
 """What Is Artificial Intelligence: code from the AI Zero to Hero explainer.
 
-Video: https://www.youtube.com/@aizerotoherousa
+Video: https://youtu.be/0hKm2AKfYts
 """
 
 from collections import deque

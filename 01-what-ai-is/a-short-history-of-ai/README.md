@@ -2,7 +2,7 @@
 
 **Level:** Beginner  ·  **Stage 1:** What AI Is
 
-▶️ **Watch the video:** https://www.youtube.com/@aizerotoherousa
+▶️ **Watch the video:** https://youtu.be/PI8sfLdYmdI
 
 🗺️ **Where it sits:** History of the whole AI circle: for most of its first four decades the field's headline results (theorem provers, A*, planners, expert systems, Deep Blue) sat outside machine learning, and the ML, deep learning and LLM circles only took over the headlines after 2012.
 

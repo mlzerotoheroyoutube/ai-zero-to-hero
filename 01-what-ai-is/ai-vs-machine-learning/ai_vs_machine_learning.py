@@ -1,6 +1,6 @@
 """AI vs Machine Learning: code from the AI Zero to Hero explainer.
 
-Video: https://www.youtube.com/@aizerotoherousa
+Video: https://youtu.be/X9yybG0eiKc
 """
 
 # Same task, two ways: lemon or orange? (diameter in cm)

@@ -1,6 +1,6 @@
 """A Short History of AI: code from the AI Zero to Hero explainer.
 
-Video: https://www.youtube.com/@aizerotoherousa
+Video: https://youtu.be/PI8sfLdYmdI
 """
 
 import re

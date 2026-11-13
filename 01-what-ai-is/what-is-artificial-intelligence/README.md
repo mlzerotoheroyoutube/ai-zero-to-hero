@@ -2,7 +2,7 @@
 
 **Level:** Beginner  ·  **Stage 1:** What AI Is
 
-▶️ **Watch the video:** https://www.youtube.com/@aizerotoherousa
+▶️ **Watch the video:** https://youtu.be/0hKm2AKfYts
 
 🗺️ **Where it sits:** This is the outer circle of the whole map: AI ⊃ machine learning ⊃ deep learning ⊃ LLMs, and everything in this vault lives in the big ring of AI that sits outside the machine learning circle.
 

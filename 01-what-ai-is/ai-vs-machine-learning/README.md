@@ -2,7 +2,7 @@
 
 **Level:** Beginner  ·  **Stage 1:** What AI Is
 
-▶️ **Watch the video:** https://www.youtube.com/@aizerotoherousa
+▶️ **Watch the video:** https://youtu.be/X9yybG0eiKc
 
 🗺️ **Where it sits:** This note draws the boundary itself: machine learning is one circle inside AI (with deep learning and LLMs nested inside it), and search, logic, planning, knowledge and control fill the rest of the AI circle without learning anything.
 
