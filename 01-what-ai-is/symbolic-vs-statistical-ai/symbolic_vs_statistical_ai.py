@@ -1,6 +1,6 @@
 """Symbolic vs Statistical AI: code from the AI Zero to Hero explainer.
 
-Video: https://www.youtube.com/@aizerotoherousa
+Video: https://youtu.be/ZrW-mGSXIGg
 """
 
 import random

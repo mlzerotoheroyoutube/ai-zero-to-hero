@@ -1,6 +1,6 @@
 """Rational Agents: code from the AI Zero to Hero explainer.
 
-Video: https://www.youtube.com/@aizerotoherousa
+Video: https://youtu.be/-oZBhXVhSGo
 """
 
 import random

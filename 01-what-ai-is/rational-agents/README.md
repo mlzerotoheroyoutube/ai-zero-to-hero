@@ -2,7 +2,7 @@
 
 **Level:** Intermediate  ·  **Stage 1:** What AI Is
 
-▶️ **Watch the video:** https://www.youtube.com/@aizerotoherousa
+▶️ **Watch the video:** https://youtu.be/-oZBhXVhSGo
 
 🗺️ **Where it sits:** Rationality is AI's definition of "doing well", and it sits above the ML question entirely: an expected-utility agent with a hand-written probability model and utility table is classic decision-theoretic AI with nothing learned, and learning only enters when those probabilities have to be estimated from experience.
 

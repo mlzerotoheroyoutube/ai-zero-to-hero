@@ -1,6 +1,6 @@
 """The Turing Test: code from the AI Zero to Hero explainer.
 
-Video: https://www.youtube.com/@aizerotoherousa
+Video: https://youtu.be/sD5nrAAMgno
 """
 
 from math import comb, sqrt

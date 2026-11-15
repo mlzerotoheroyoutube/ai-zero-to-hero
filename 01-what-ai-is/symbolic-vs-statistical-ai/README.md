@@ -2,7 +2,7 @@
 
 **Level:** Intermediate  ·  **Stage 1:** What AI Is
 
-▶️ **Watch the video:** https://www.youtube.com/@aizerotoherousa
+▶️ **Watch the video:** https://youtu.be/ZrW-mGSXIGg
 
 🗺️ **Where it sits:** Both styles live inside the AI circle and both straddle the ML boundary: a hand-written rule base or a Bayes net with expert-set numbers is AI without ML, while a learned decision tree or a trained neural network is ML, so "symbolic vs statistical" describes the representation and "learned vs written" decides whether it's machine learning.
 

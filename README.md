@@ -16,10 +16,10 @@ Most scripts need only the Python standard library. A few use numpy (`pip instal
 | [What Is Artificial Intelligence](01-what-ai-is/what-is-artificial-intelligence) | [watch](https://youtu.be/0hKm2AKfYts) | ✅ |
 | [AI vs Machine Learning](01-what-ai-is/ai-vs-machine-learning) | [watch](https://youtu.be/X9yybG0eiKc) | ✅ |
 | [A Short History of AI](01-what-ai-is/a-short-history-of-ai) | [watch](https://youtu.be/PI8sfLdYmdI) | ✅ |
-| [Agents and Environments](01-what-ai-is/agents-and-environments) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
-| [Rational Agents](01-what-ai-is/rational-agents) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
-| [Symbolic vs Statistical AI](01-what-ai-is/symbolic-vs-statistical-ai) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
-| [The Turing Test](01-what-ai-is/the-turing-test) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Agents and Environments](01-what-ai-is/agents-and-environments) | [watch](https://youtu.be/mP_DYDbmSoE) | ✅ |
+| [Rational Agents](01-what-ai-is/rational-agents) | [watch](https://youtu.be/-oZBhXVhSGo) | ✅ |
+| [Symbolic vs Statistical AI](01-what-ai-is/symbolic-vs-statistical-ai) | [watch](https://youtu.be/ZrW-mGSXIGg) | ✅ |
+| [The Turing Test](01-what-ai-is/the-turing-test) | [watch](https://youtu.be/sD5nrAAMgno) | ✅ |
 | [AI Winters and Hype Cycles](01-what-ai-is/ai-winters-and-hype-cycles) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
 
 ### Stage 2: Search
@@ -88,6 +88,46 @@ Most scripts need only the Python standard library. A few use numpy (`pip instal
 | [Hidden Markov Models](06-reasoning-under-uncertainty/hidden-markov-models) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
 | [Kalman Filter](06-reasoning-under-uncertainty/kalman-filter) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
 | [Particle Filters](06-reasoning-under-uncertainty/particle-filters) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Fuzzy Logic](06-reasoning-under-uncertainty/fuzzy-logic) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+
+### Stage 7: Robots, Games & Many Agents
+
+| Concept | Video | Code |
+|---|---|---|
+| [PID Control](07-robots-games-many-agents/pid-control) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Path Planning with RRT](07-robots-games-many-agents/path-planning-with-rrt) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [SLAM](07-robots-games-many-agents/slam) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Behaviour Trees](07-robots-games-many-agents/behaviour-trees) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Game Theory](07-robots-games-many-agents/game-theory) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Nash Equilibrium](07-robots-games-many-agents/nash-equilibrium) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Auctions and Mechanism Design](07-robots-games-many-agents/auctions-and-mechanism-design) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Multi-Agent Coordination](07-robots-games-many-agents/multi-agent-coordination) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+
+### Stage 8: Where ML Fits
+
+| Concept | Video | Code |
+|---|---|---|
+| [Learning as One Tool Among Many](08-where-ml-fits/learning-as-one-tool-among-many) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Neuro-Symbolic AI](08-where-ml-fits/neuro-symbolic-ai) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [How AlphaGo Combined Search and Learning](08-where-ml-fits/how-alphago-combined-search-and-learning) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+
+### Stage 9: Building AI Systems
+
+| Concept | Video | Code |
+|---|---|---|
+| [What is Prompt Engineering](09-building-ai-systems/what-is-prompt-engineering) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Anatomy of a Prompt](09-building-ai-systems/anatomy-of-a-prompt) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [System Prompts](09-building-ai-systems/system-prompts) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Zero-Shot Prompting](09-building-ai-systems/zero-shot-prompting) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Few-Shot Prompting](09-building-ai-systems/few-shot-prompting) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Role and Persona Prompting](09-building-ai-systems/role-and-persona-prompting) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [XML Tags and Delimiters](09-building-ai-systems/xml-tags-and-delimiters) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Output Formatting Instructions](09-building-ai-systems/output-formatting-instructions) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Chain-of-Thought Prompting](09-building-ai-systems/chain-of-thought-prompting) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Prefilling Responses](09-building-ai-systems/prefilling-responses) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Prompt Chaining](09-building-ai-systems/prompt-chaining) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Prompt Templates and Versioning](09-building-ai-systems/prompt-templates-and-versioning) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Meta-Prompting](09-building-ai-systems/meta-prompting) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
 
 Machine learning in depth lives on the sister channel, [ML Zero to Hero](https://www.youtube.com/@mlzerotoherousa), with its code at
 [github.com/mlzerotoheroyoutube](https://github.com/mlzerotoheroyoutube).

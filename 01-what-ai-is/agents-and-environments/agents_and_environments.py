@@ -1,6 +1,6 @@
 """Agents and Environments: code from the AI Zero to Hero explainer.
 
-Video: https://www.youtube.com/@aizerotoherousa
+Video: https://youtu.be/mP_DYDbmSoE
 """
 
 import random

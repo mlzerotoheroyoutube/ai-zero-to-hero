@@ -2,7 +2,7 @@
 
 **Level:** Beginner  ·  **Stage 1:** What AI Is
 
-▶️ **Watch the video:** https://www.youtube.com/@aizerotoherousa
+▶️ **Watch the video:** https://youtu.be/sD5nrAAMgno
 
 🗺️ **Where it sits:** A yardstick for the whole AI circle that is blind to method: a hand-written pattern matcher like ELIZA (no learning) and a trained LLM (deep learning) sit the same exam, which is exactly why passing it tells you little about which part of AI did the work.
 

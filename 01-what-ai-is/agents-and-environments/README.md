@@ -2,7 +2,7 @@
 
 **Level:** Beginner  ·  **Stage 1:** What AI Is
 
-▶️ **Watch the video:** https://www.youtube.com/@aizerotoherousa
+▶️ **Watch the video:** https://youtu.be/mP_DYDbmSoE
 
 🗺️ **Where it sits:** The agent framework covers all of AI, inside and outside machine learning; of its five classic designs only the "learning agent" involves machine learning, and the other four are built entirely from rules, models, goals and utilities that someone wrote.
 
