@@ -20,13 +20,13 @@ Most scripts need only the Python standard library. A few use numpy (`pip instal
 | [Rational Agents](01-what-ai-is/rational-agents) | [watch](https://youtu.be/-oZBhXVhSGo) | ✅ |
 | [Symbolic vs Statistical AI](01-what-ai-is/symbolic-vs-statistical-ai) | [watch](https://youtu.be/ZrW-mGSXIGg) | ✅ |
 | [The Turing Test](01-what-ai-is/the-turing-test) | [watch](https://youtu.be/sD5nrAAMgno) | ✅ |
-| [AI Winters and Hype Cycles](01-what-ai-is/ai-winters-and-hype-cycles) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [AI Winters and Hype Cycles](01-what-ai-is/ai-winters-and-hype-cycles) | [watch](https://youtu.be/xRqU_Pdp2yI) | ✅ |
 
 ### Stage 2: Search
 
 | Concept | Video | Code |
 |---|---|---|
-| [Problem Formulation and State Spaces](02-search/problem-formulation-and-state-spaces) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Problem Formulation and State Spaces](02-search/problem-formulation-and-state-spaces) | [watch](https://youtu.be/tnGf-W6ACWE) | ✅ |
 | [Breadth-First and Depth-First Search](02-search/breadth-first-and-depth-first-search) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
 | [Uniform-Cost Search](02-search/uniform-cost-search) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
 | [A-Star Search](02-search/a-star-search) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
@@ -128,6 +128,31 @@ Most scripts need only the Python standard library. A few use numpy (`pip instal
 | [Prompt Chaining](09-building-ai-systems/prompt-chaining) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
 | [Prompt Templates and Versioning](09-building-ai-systems/prompt-templates-and-versioning) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
 | [Meta-Prompting](09-building-ai-systems/meta-prompting) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Prompting Reasoning Models](09-building-ai-systems/prompting-reasoning-models) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [In-Context Learning](09-building-ai-systems/in-context-learning) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Prompt Sensitivity and Robustness](09-building-ai-systems/prompt-sensitivity-and-robustness) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Automatic Prompt Optimization](09-building-ai-systems/automatic-prompt-optimization) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [DSPy](09-building-ai-systems/dspy) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Context Windows](09-building-ai-systems/context-windows) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Context Engineering](09-building-ai-systems/context-engineering) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Lost in the Middle](09-building-ai-systems/lost-in-the-middle) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Context Budgeting](09-building-ai-systems/context-budgeting) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Summarization and Memory Buffers](09-building-ai-systems/summarization-and-memory-buffers) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Conversation State Management](09-building-ai-systems/conversation-state-management) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Long Context Models](09-building-ai-systems/long-context-models) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Context Rot](09-building-ai-systems/context-rot) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Context Compression](09-building-ai-systems/context-compression) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Just-in-Time Context Retrieval](09-building-ai-systems/just-in-time-context-retrieval) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Instruction Hierarchy](09-building-ai-systems/instruction-hierarchy) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [What is AI Engineering](09-building-ai-systems/what-is-ai-engineering) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [AI Engineer vs ML Engineer](09-building-ai-systems/ai-engineer-vs-ml-engineer) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [LLM API Fundamentals](09-building-ai-systems/llm-api-fundamentals) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Messages API and Chat Format](09-building-ai-systems/messages-api-and-chat-format) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Prompt-Based Prototyping](09-building-ai-systems/prompt-based-prototyping) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Building a Chatbot](09-building-ai-systems/building-a-chatbot) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Anthropic API](09-building-ai-systems/anthropic-api) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [OpenAI API](09-building-ai-systems/openai-api) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
+| [Classification with LLMs](09-building-ai-systems/classification-with-llms) | [watch](https://www.youtube.com/@aizerotoherousa) | ✅ |
 
 Machine learning in depth lives on the sister channel, [ML Zero to Hero](https://www.youtube.com/@mlzerotoherousa), with its code at
 [github.com/mlzerotoheroyoutube](https://github.com/mlzerotoheroyoutube).

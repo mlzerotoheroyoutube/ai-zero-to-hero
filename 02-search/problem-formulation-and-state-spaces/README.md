@@ -2,7 +2,7 @@
 
 **Level:** Beginner  ·  **Stage 2:** Search
 
-▶️ **Watch the video:** https://www.youtube.com/@aizerotoherousa
+▶️ **Watch the video:** https://youtu.be/tnGf-W6ACWE
 
 🗺️ **Where it sits:** Classic AI, outside machine learning: formulating a problem is a modelling step a person does, and the search that follows reasons over that model without learning anything from data.
 

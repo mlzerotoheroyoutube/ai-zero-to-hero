@@ -1,6 +1,6 @@
 """AI Winters and Hype Cycles: code from the AI Zero to Hero explainer.
 
-Video: https://www.youtube.com/@aizerotoherousa
+Video: https://youtu.be/xRqU_Pdp2yI
 """
 
 import random

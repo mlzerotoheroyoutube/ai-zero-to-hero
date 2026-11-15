@@ -2,7 +2,7 @@
 
 **Level:** Beginner  ·  **Stage 1:** What AI Is
 
-▶️ **Watch the video:** https://www.youtube.com/@aizerotoherousa
+▶️ **Watch the video:** https://youtu.be/xRqU_Pdp2yI
 
 🗺️ **Where it sits:** A story about the whole AI circle: the first winter hit symbolic search and translation work plus early neural networks, the second hit rule-based expert systems (classic AI with no learning), and today's boom is centred on the deep learning and LLM circles inside ML.
 
